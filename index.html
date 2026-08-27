@@ -1,0 +1,167 @@
+<!DOCTYPE html> 
+<html lang="bn"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Md. Anowar Zahid | Digital Marketer</title> 
+  <meta name="description" content="Md. Anowar Zahid - Professional Digital Marketer, SEO, Social Media Marketing, Meta Ads, Google Ads and Content Creation."> 
+  <style> 
+    *{box-sizing:border-box;margin:0;padding:0} 
+    html{scroll-behavior:smooth} 
+    body{font-family:Arial,"Noto Sans Bengali",sans-serif;line-height:1.7;color:#172033;background:#f7f9fc} 
+    a{text-decoration:none;color:inherit} 
+    .container{width:min(1120px,92%);margin:auto} 
+    header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid #e7ebf2} 
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between} 
+    .logo{font-size:23px;font-weight:800;color:#1769ff} 
+    .logo span{color:#111827} 
+    .navlinks{display:flex;gap:25px;list-style:none;font-weight:600} 
+    .navlinks a:hover{color:#1769ff} 
+    .menu{display:none;font-size:26px;cursor:pointer} 
+    .hero{padding:95px 0 80px;background:linear-gradient(135deg,#eef5ff,#fff 55%,#f1f8ff)} 
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center} 
+    .badge{display:inline-block;padding:7px 14px;border-radius:30px;background:#e3efff;color:#1769ff;font-weight:700;margin-bottom:18px} 
+    h1{font-size:clamp(40px,6vw,68px);line-height:1.08;margin-bottom:20px} 
+    h1 span{color:#1769ff} 
+    .hero p{font-size:18px;color:#5d687c;max-width:650px;margin-bottom:28px} 
+    .buttons{display:flex;gap:13px;flex-wrap:wrap} 
+    .btn{display:inline-block;padding:13px 23px;border-radius:10px;font-weight:700;border:1px solid #1769ff} 
+    .primary{background:#1769ff;color:white} 
+    .secondary{color:#1769ff;background:white} 
+    .card{background:white;border-radius:24px;padding:30px;box-shadow:0 20px 55px rgba(27,64,115,.12)} 
+    .profile{height:340px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#1769ff,#5a9cff);color:#fff;text-align:center} 
+    .profile .initial{width:155px;height:155px;border-radius:50%;border:5px solid rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:800;margin:auto} 
+    section{padding:82px 0} 
+    .section-title{text-align:center;margin-bottom:45px} 
+    .section-title h2{font-size:38px;margin-bottom:8px} 
+    .section-title p{color:#687386} 
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px} 
+    .service{background:white;padding:28px;border-radius:18px;border:1px solid #e8edf5;transition:.25s} 
+    .service:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(27,64,115,.1)} 
+    .icon{font-size:32px;margin-bottom:12px} 
+    .service h3{margin-bottom:8px} 
+    .service p{color:#687386} 
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center} 
+    .about p{color:#687386;margin:12px 0} 
+    .skills{display:grid;gap:17px} 
+    .skill-row{font-weight:700} 
+    .bar{height:9px;background:#e8edf5;border-radius:20px;overflow:hidden;margin-top:7px} 
+    .bar i{display:block;height:100%;background:#1769ff;border-radius:20px} 
+    .contact{background:#101828;color:white} 
+    .contact .section-title p{color:#b9c3d4} 
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px} 
+    .contact-card{background:#182235;padding:28px;border-radius:18px} 
+    .contact-card p{color:#c5cede;margin:8px 0} 
+    footer{padding:25px 0;background:#0b1220;color:#aeb8c8;text-align:center} 
+    @media(max-width:800px){ 
+      .navlinks{display:none;position:absolute;top:72px;left:0;width:100%;background:#fff;padding:20px;flex-direction:column;border-bottom:1px solid #e7ebf2} 
+      .navlinks.show{display:flex}.menu{display:block} 
+      .hero-grid,.about,.contact-grid{grid-template-columns:1fr} 
+      .services{grid-template-columns:1fr 1fr} 
+    } 
+    @media(max-width:520px){.services{grid-template-columns:1fr}.hero{padding-top:65px}section{padding:60px 0}} 
+  </style> 
+</head> 
+<body> 
+<header> 
+  <div class="container"> 
+    <nav> 
+      <a class="logo" href="#home">Zahid<span>.</span></a> 
+      <ul class="navlinks" id="navlinks"> 
+        <li><a href="#home">হোম</a></li> 
+        <li><a href="#services">সার্ভিস</a></li> 
+        <li><a href="#about">আমার সম্পর্কে</a></li> 
+        <li><a href="#contact">যোগাযোগ</a></li> 
+      </ul> 
+      <div class="menu" onclick="document.getElementById('navlinks').classList.toggle('show')">☰</div> 
+    </nav> 
+  </div> 
+</header> 
+ 
+<main id="home"> 
+  <section class="hero"> 
+    <div class="container hero-grid"> 
+      <div> 
+        <div class="badge">🚀 Professional Digital Marketer</div> 
+        <h1>আপনার ব্র্যান্ডকে<br><span>ডিজিটালে এগিয়ে</span> নিতে চাই</h1> 
+        <p>আমি Md. Anowar Zahid। SEO, Social Media Marketing, Meta Ads, Google Ads এবং Content Marketing-এর মাধ্যমে ব্যবসার অনলাইন উপস্থিতি ও গ্রোথ বাড়াতে কাজ করি।</p> 
+        <div class="buttons"> 
+          <a class="btn primary" href="#contact">কাজের জন্য যোগাযোগ</a> 
+          <a class="btn secondary" href="#services">আমার সার্ভিস</a> 
+        </div> 
+      </div> 
+      <div class="card profile"> 
+        <div> 
+          <div class="initial">Z</div> 
+          <h2 style="margin-top:18px">Md. Anowar Zahid</h2> 
+          <p style="opacity:.9">Digital Marketer & Content Creator</p> 
+        </div> 
+      </div> 
+    </div> 
+  </section> 
+ 
+  <section id="services"> 
+    <div class="container"> 
+      <div class="section-title"> 
+        <h2>আমার সার্ভিস</h2> 
+        <p>আপনার অনলাইন ব্যবসার জন্য প্রয়োজনীয় ডিজিটাল সল্যুশন</p> 
+      </div> 
+      <div class="services"> 
+        <div class="service"><div class="icon">🔎</div><h3>SEO</h3><p>সার্চ ইঞ্জিনে ওয়েবসাইটের ভিজিবিলিটি ও অর্গানিক ট্রাফিক বাড়াতে SEO সল্যুশন।</p></div> 
+        <div class="service"><div class="icon">📱</div><h3>Social Media Marketing</h3><p>Facebook, Instagram ও অন্যান্য প্ল্যাটফর্মে কনটেন্ট ও মার্কেটিং স্ট্র্যাটেজি।</p></div> 
+        <div class="service"><div class="icon">🎯</div><h3>Meta Ads</h3><p>টার্গেটেড Facebook ও Instagram বিজ্ঞাপনের মাধ্যমে সঠিক অডিয়েন্সে পৌঁছানো।</p></div> 
+        <div class="service"><div class="icon">📈</div><h3>Google Ads</h3><p>সঠিক কিওয়ার্ড ও অডিয়েন্স টার্গেট করে Google Ads ক্যাম্পেইন ম্যানেজমেন্ট।</p></div> 
+        <div class="service"><div class="icon">🎬</div><h3>Content Marketing</h3><p>ব্র্যান্ডের জন্য আকর্ষণীয় সোশ্যাল মিডিয়া কনটেন্ট, ভিডিও আইডিয়া ও কনটেন্ট প্ল্যান।</p></div> 
+        <div class="service"><div class="icon">✉️</div><h3>Email Marketing</h3><p>লিড ও কাস্টমার ধরে রাখতে কার্যকর Email Marketing কৌশল ও ক্যাম্পেইন।</p></div> 
+      </div> 
+    </div> 
+  </section> 
+ 
+  <section id="about" style="background:#fff"> 
+    <div class="container about"> 
+      <div> 
+        <div class="badge">About Me</div> 
+        <h2 style="font-size:40px">ডিজিটাল মার্কেটিংকে করি ফলাফলমুখী</h2> 
+        <p>আমার লক্ষ্য শুধু পোস্ট বা বিজ্ঞাপন চালানো নয়—ডেটা, কনটেন্ট এবং সঠিক মার্কেটিং কৌশল ব্যবহার করে আপনার ব্র্যান্ডের বাস্তব গ্রোথ তৈরি করা।</p> 
+        <p>আপনার ব্যবসার লক্ষ্য অনুযায়ী পরিকল্পনা, কনটেন্ট, বিজ্ঞাপন এবং সোশ্যাল মিডিয়া ম্যানেজমেন্টে আমি সহযোগিতা করতে পারি।</p> 
+      </div> 
+      <div class="card skills"> 
+        <div class="skill-row">Social Media Marketing <div class="bar"><i style="width:90%"></i></div></div> 
+        <div class="skill-row">SEO <div class="bar"><i style="width:85%"></i></div></div> 
+        <div class="skill-row">Meta Ads <div class="bar"><i style="width:88%"></i></div></div> 
+        <div class="skill-row">Content Marketing <div class="bar"><i style="width:92%"></i></div></div> 
+      </div> 
+    </div> 
+  </section> 
+ 
+  <section id="contact" class="contact"> 
+    <div class="container"> 
+      <div class="section-title"> 
+        <h2>চলুন একসাথে কাজ করি</h2> 
+        <p>আপনার প্রজেক্ট বা ব্যবসার প্রয়োজন জানাতে যোগাযোগ করুন।</p> 
+      </div> 
+      <div class="contact-grid"> 
+        <div class="contact-card"> 
+          <h3>📩 যোগাযোগ</h3> 
+          <p>Email: mz091766@gmail.com</p> 
+          <p>Phone: +880 1942883291</p> 
+          <p>Facebook: DigitalBangla Hub</p> 
+        </div> 
+        <div class="contact-card"> 
+          <h3>💼 কাজের ধরন</h3> 
+          <p>Digital Marketing • SEO • Social Media • Meta Ads • Google Ads • Content Creation</p> 
+          <a class="btn primary" style="margin-top:12px" href="mailto:mz091766@gmail.com">ইমেইল করুন</a> 
+        </div> 
+      </div> 
+    </div> 
+  </section> 
+</main> 
+ 
+<footer> 
+  <div class="container">© 2026 Md. Anowar Zahid. All Rights Reserved.</div> 
+</footer> 
+<script> 
+  document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('show'))); 
+</script> 
+</body> 
+</html>
